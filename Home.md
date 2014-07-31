@@ -1,3 +1,3 @@
-- [安装开发版扩展](InstallUnpackedExtension)
+- [安装开发版扩展]
 - [如何参与项目](HowToContribute)
 - [贡献者](Contributors)
