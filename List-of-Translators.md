@@ -1,1 +1,3 @@
-List of Translators
+ - **有道翻译** - 支持查词和整句翻译，通过有道翻译 [API](http://fanyi.youdao.com/openapi) 获取数据
+ - ~~**百度翻译**~~ - 百度翻译的词典 API 服务下架，所以百度翻译暂时去除了
+ - 金山词霸 - 尚未支持（金山词霸 [API](http://open.iciba.com/?c=wiki&t=cc))
